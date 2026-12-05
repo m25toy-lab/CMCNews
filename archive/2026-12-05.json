@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-05",
+  "articles": [
+    {
+      "title_ja": "バイオ医薬品製剤をPTFEコーティング撹拌子で撹拌ストレス負荷した際に生じるポリテトラフルオロエチレン（PTFE）含有微粒子の想定外の発生",
+      "original_title": "Stirring the pot: Surprising observation of polytetrafluoroethylene (PTFE)-containing particles when stir-stressing biologic formulations with PTFE-coated stir bars",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0022354926004417?dgcid=rss_sd_all",
+      "source": "JPharmSci",
+      "category_tag": "製剤・物性解析",
+      "points": [
+        "抗体等のバイオ医薬品製剤の物理的強制劣化試験（撹拌ストレス試験）において、PTFE被覆撹拌子から脱落するPTFE由来の不溶性微粒子の挙動と発生原因を調査・特定した。",
+        "微粒子測定および分光同定（ラマン分光やFT-IR、光学的粒子解析）により、撹拌摩擦によりPTFE微粒子が液中に脱落し、タンパク質の凝集体様粒子と酷似した粒子として検出されることを実証した。",
+        "製剤開発における強制劣化・安定性試験でタンパク質凝集と誤認（偽陽性）するリスクを警告し、撹拌ストレス試験の治具選定や微粒子キャラクタリゼーションにおける注意点を示した。"
+      ]
+    },
+    {
+      "title_ja": "実世界分析データを用いたAAV空/満キャプシド比率測定法の回顧的評価",
+      "original_title": "Retrospective assessment of AAV empty/full capsid methods using real-world analytical data",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0022354926004624?dgcid=rss_sd_all",
+      "source": "JPharmSci",
+      "category_tag": "物性・分析",
+      "points": [
+        "アデノ随伴ウイルス（AAV）遺伝子治療用ベクターの重要品質特性（CQA）である空（Empty）/満（Full）キャプシド比率について、複数の直交分析法から得られた実測データを回顧的に比較検証した。",
+        "AUC（超遠心分析）、AEX-HPLC（陰イオン交換クロマトグラフィー）、質量分析（CD-MS）などの各手法間で得られる定量値のばらつき、感度、および血清型依存性を統計的に明らかにした。",
+        "AAV製剤のプロセス開発から品質管理・出荷試験において、目的に応じた適切な分析プラットフォームの選定基準および手法間相関の評価指針を提供した。"
+      ]
+    },
+    {
+      "title_ja": "バイオ医薬品の処方スクリーニングおよび物理的安定性評価のための微量ハイスループット乳光度（Opalescence）アッセイの開発",
+      "original_title": "Development of a micro-volume high-throughput opalescence assay for biopharmaceutical formulation screening and physical stability assessment",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0022354926011701?dgcid=rss_sd_all",
+      "source": "IJP",
+      "category_tag": "製剤・物性解析",
+      "points": [
+        "高濃度抗体製剤の開発で問題となる液液相分離（LLPS）や自己会合に起因する「乳光度（オパレッセンス）」を、微量サンプルかつ高スループットで迅速評価する測定系を構築した。",
+        "マイクロプレートベースの光学測定系を最適化し、消費サンプル量を最小化しながら濁度や散乱特性を高精度に検出し、複数処方条件（pH、塩、添加剤）を網羅的にスクリーニング可能にした。",
+        "初期処方スクリーニングにおいて抗体のコロイド安定性や相分離リスクを早期に見極め、皮下投与用高濃度製剤の処方設計効率を大幅に向上させる手法を確立した。"
+      ]
+    }
+  ]
+}
