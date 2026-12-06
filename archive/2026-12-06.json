@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-06",
+  "articles": [
+    {
+      "title_ja": "分析用超遠心法および各種生物物理学的測定法によるアデノウイルスの構造完全性と安定性の評価",
+      "original_title": "Assessing adenovirus structural integrity and stability through analytical ultracentrifugation and supporting biophysical methods",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0022354926004612?dgcid=rss_sd_all",
+      "source": "JPharmSci",
+      "category_tag": "物性・分析",
+      "points": [
+        "遺伝子治療やワクチンベクターとして汎用されるアデノウイルス（AdV）のキャプシド完全性、空/満粒子比率、および物理的安定性を、分析用超遠心法（AUC-SV）を基軸とする直交的生物物理分析系により評価した。",
+        "AUC-SVは完全粒子（Full）、空粒子（Empty）、中間体粒子を高解像度で定量可能であり、熱ストレスや凍結融解ストレスに伴うゲノム放出やキャプシド解離、凝集挙動をDLSや蛍光アッセイと相関づけて追跡できた。",
+        "ウイルスベクター製剤のCQA（重要品質特性）であるカプシド内包率や凝集プロファイルの評価において、AUCが強力な直交的標準分析手法となり、処方最適化や安定性評価に極めて有用であることが示された。"
+      ]
+    },
+    {
+      "title_ja": "トレハロース-水系の二次ガラス転移に対する凍結条件の影響と凍結乾燥ケーキ特性への波及",
+      "original_title": "Influence of freezing conditions on secondary glass transition of trehalose-water system and its impact on lyophilized cake properties",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0022354926004697?dgcid=rss_sd_all",
+      "source": "JPharmSci",
+      "category_tag": "製剤・物性解析",
+      "points": [
+        "バイオ医薬品の凍結乾燥保護剤として汎用されるトレハロース水溶液において、凍結プロファイル（冷却速度・アニーリング）が凍結濃縮相の二次ガラス転移挙動（Tg'）および最終ケーキ構造に及ぼす影響を熱分析により検証した。",
+        "凍結速度およびアニーリング温度の相違によって最大凍結濃縮液の物性および氷結晶形態が大きく変化し、乾燥ケーキの見かけ比容積、比表面積、再溶解性、およびケーキ収縮（コラプス）発生閾値に直接影響することが判明した。",
+        "タンパク質・抗体製剤の凍結乾燥プロセス開発において、凍結ステップの制御がケーキの外観・物理的安定性のみならず、一次・二次乾燥の効率化と品質確保に直結する重要パラメータであることを明示した。"
+      ]
+    },
+    {
+      "title_ja": "脂質ナノ粒子（LNP）とその次世代型：深部組織透過および臨床応用への設計原理",
+      "original_title": "Lipid nanoparticles and their successors: Design principles for dense tissue penetration and clinical translation",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0169409X26002371?dgcid=rss_sd_all",
+      "source": "ADDR",
+      "category_tag": "製剤・DDS",
+      "points": [
+        "mRNAワクチンで成功を収めた脂質ナノ粒子（LNP）について、肝外組織や固形腫瘍、線維化組織などの高密度細胞外マトリックス（ECM）への深部浸透を可能にする次世代型設計戦略を体系的に総説した。",
+        "イオン化性脂質の化学構造最適化、PEG脂質の脱落動態制御、表面リガンド修飾、サイズ微細化（<50 nm）、生体模倣型ハイブリッドキャリアへの展開が組織透過性向上に必須である点を整理した。",
+        "非肝臓標的の核酸送達（全身投与・局所投与）におけるLNP処方設計のガイドラインを提供し、組織浸透性とエンドソーム脱出能の両立というCMC・トランスレーショナル課題の解決策を提示している。"
+      ]
+    },
+    {
+      "title_ja": "非ウイルス遺伝子送達におけるメカニズムに基づくIVIVC：ナノ粒子の生体内変容から治療効果発現まで",
+      "original_title": "Toward mechanism-informed IVIVC in non-viral gene delivery: From nanoparticle transformation to therapeutic action",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0169409X26002383?dgcid=rss_sd_all",
+      "source": "ADDR",
+      "category_tag": "製剤・DDS",
+      "points": [
+        "LNPやポリプレックスなどの非ウイルス遺伝子送達系を対象に、血中での生体分子コロナ形成、体内動態、細胞内移行、エンドソーム脱出を経て発現に至る多段階プロセスをモデル化し、メカニズムに基づくIVIVC（生体内外相関）構築の枠組みを論じた。",
+        "従来の単純な放出試験では予測できない、ナノキャリアの物理化学的特性変容（コロイド不安定化、電荷変化）と生体内クリアランス・トランスフェクション効率の非線形な関係を定量的に結びつけるアプローチを整理した。",
+        "核酸医薬品DDS製剤開発において、in vitro試験結果から臨床動態・薬効を予測するためのバイオレラバント試験系およびPBPKモデリングの標準化に向けたCMC要件を提唱している。"
+      ]
+    },
+    {
+      "title_ja": "免疫調節因子としての抗体薬物複合体（ADC）：現状の展望、課題、および機会",
+      "original_title": "Antibody-drug conjugates as immune modulators: current landscape, challenges, and opportunities",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0168365926009302?dgcid=rss_sd_all",
+      "source": "JCR",
+      "category_tag": "抗体・バイオプロセス",
+      "points": [
+        "細胞傷害性ペイロードを送達する従来のADCから、免疫チェックポイント阻害剤、STINGアゴニスト、TLRアゴニスト等を搭載し免疫微小環境を標的修飾する次世代「免疫調節型ADC（ISAC/iADC）」の開発動向と課題を包括的にレビューした。",
+        "抗原結合親和性、薬物抗体比（DAR）、リンカーの生体安定性と切断機構が免疫系活性化と全身毒性（サイトカイン放出症候群等）のバランスを決定づけるメカニズムを解説した。",
+        "抗体工学、均一結合技術（部位特異的コンジュゲーション）、およびバイオアナリシス（遊離薬物・抗体結合薬物の定量）の観点から、次世代ADCの製剤設計とCMC管理戦略の要件を明示した。"
+      ]
+    },
+    {
+      "title_ja": "遺伝性・希少疾患向けナノ有効化RNAおよび遺伝子治療薬：データ駆動型ランドスケープ解析",
+      "original_title": "Nano-enabled RNA and gene therapeutics for genetic and rare diseases: a data-driven landscape analysis",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0168365926009946?dgcid=rss_sd_all",
+      "source": "JCR",
+      "category_tag": "製剤・DDS",
+      "points": [
+        "希少疾患・単一遺伝子疾患を標的とした臨床開発中および上市済みのナノRNA・遺伝子治療製剤について、送達プラットフォーム（LNP、高分子ナノ粒子、リポソーム等）と標的臓器の相関をデータ駆動型で網羅解析した。",
+        "肝標的製剤からCNS、呼吸器、眼科領域への送達技術のシフト状況、ならびに中和抗体の回避や反復投与耐性を克服するための材料工学的進展を抽出・可視化した。",
+        "希少疾患用核酸製剤のCMC開発におけるスケールアップ容易性、品質安定性（カプセル化率、遊離核酸率）、および規制上の承認プロファイルに関する知見を整理した。"
+      ]
+    },
+    {
+      "title_ja": "長期保存および熱ストレス後における呼吸器合胞体ウイルス（RSV）ウイルス様粒子（VLP）ワクチンの免疫原性と保護有効性",
+      "original_title": "Immunogenicity and protective efficacy of a respiratory syncytial virus virus-like particle vaccine following long-term storage and thermal stress",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0022354926004752?dgcid=rss_sd_all",
+      "source": "JPharmSci",
+      "category_tag": "製剤・物性解析",
+      "points": [
+        "RSVのFタンパク質を提示するウイルス様粒子（VLP）ワクチン製剤について、長期冷蔵保存および過酷熱ストレス負荷後の高次構造安定性、粒子径分布、およびin vivo免疫誘導能・感染防御能を検証した。",
+        "熱ストレスにより一部の抗原エピトープの変性や粒子凝集が見られたものの、一定の保存条件下では抗原特異的中和抗体価およびT細胞応答の誘導能が維持される物理化学的限界領域を特定した。",
+        "コールドチェーン依存度を低減したVLPワクチン製剤の処方設計（安定化剤の選定）および安定性試験プロトコルの設定に向けた重要基礎データを提供している。"
+      ]
+    }
+  ]
+}
