@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-09",
+  "articles": [
+    {
+      "title_ja": "脂質ナノ粒子（LNP）とその次世代型：高密度組織浸透と臨床応用への設計原理",
+      "original_title": "Lipid nanoparticles and their successors: Design principles for dense tissue penetration and clinical translation",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0169409X26002371?dgcid=rss_sd_all",
+      "source": "Advanced Drug Delivery Reviews",
+      "category_tag": "製剤・DDS",
+      "points": [
+        "mRNAワクチンで確立されたLNP技術を腫瘍間質や脳などの高密度組織へ深部浸透させるための構造的要件と次世代担体の設計原理を包括的に総括。",
+        "粒子サイズ、表面電荷、PEGモル比や脱落キネティクス、イオン化性脂質のpKa制御が組織透過性および細胞内エンドソーム脱出効率に与える影響を機構論的に整理。",
+        "肝外標的化（肝臓以外へのデリバリー）や局所投与製剤の処方最適化、スケールアップ製造および物理化学的安定性（CMC）確立に向けた重要品質特性（CQA）の指針を提示。"
+      ]
+    },
+    {
+      "title_ja": "非ウイルス性遺伝子送達における機構ベースのIVIVC：ナノ粒子の構造変化から治療作用まで",
+      "original_title": "Toward mechanism-informed IVIVC in non-viral gene delivery: From nanoparticle transformation to therapeutic action",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0169409X26002383?dgcid=rss_sd_all",
+      "source": "Advanced Drug Delivery Reviews",
+      "category_tag": "製剤・DDS",
+      "points": [
+        "LNPやポリプレックスなどの非ウイルス性核酸送達システムにおける、生体内投与後の物理的変性・コロナ形成・崩壊挙動を考慮したin vitro-in vivo相関性（IVIVC）構築の枠組みを議論。",
+        "生体模倣環境（血清タンパク質共存下やせん断応力下）でのナノ粒子凝集・再構成ダイナミクスと、それに伴う細胞内取り込み・エンドソーム脱出能の相関モデルを体系化。",
+        "従来の単純な放出試験を超えて、核酸製剤の生体内有効性を高精度に予測するための新規直交分析系およびCMC評価基準の必要性を強調。"
+      ]
+    },
+    {
+      "title_ja": "免疫調節剤としての抗体薬物複合体（ADC）：現状、課題、展望",
+      "original_title": "Antibody-drug conjugates as immune modulators: current landscape, challenges, and opportunities",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0168365926009302?dgcid=rss_sd_all",
+      "source": "Journal of Controlled Release",
+      "category_tag": "抗体・バイオプロセス",
+      "points": [
+        "従来の殺細胞性ペイロード担持ADCから発展し、免疫チェックポイント阻害剤や免疫アゴニスト（STING/TLR等）を結合させた新規免疫調節型ADC（ISACなど）の設計戦略をレビュー。",
+        "標的結合親和性、リンカーの安定性と切断機構（プロテアーゼ/pH依存性）、薬物抗体比（DAR）の厳密な制御が全身性毒性回避と標的特異的免疫賦活の両立に果たす役割を詳述。",
+        "不均一な凝集や分解リスクを抑えつつ一定のDARプロファイルを確保するためのバイオプロセス接合技術および分析・品質管理（CMC）上の課題を提示。"
+      ]
+    },
+    {
+      "title_ja": "トレハロース-水系の二次ガラス転移に対する凍結条件の影響と凍結乾燥ケーキ物性への影響",
+      "original_title": "Influence of freezing conditions on secondary glass transition of trehalose-water system and its impact on lyophilized cake properties",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0022354926004697?dgcid=rss_sd_all",
+      "source": "Journal of Pharmaceutical Sciences",
+      "category_tag": "製剤・物性解析",
+      "points": [
+        "バイオ医薬品の代表的凍結保護剤であるトレハロース水溶液を対象に、冷却速度やアニーリングなどの凍結条件が凍結濃縮相の二次ガラス転移（Tg'）および最終ケーキ構造に及ぼす影響を熱分析により検証。",
+        "特定の過冷却度および冷却プロファイルによりTg'がシフトし、凍結乾燥ケーキの比表面積、再溶解性、および微細な収縮・コラプス挙動が直接的に左右されることを実証。",
+        "バイオ医薬品（タンパク質・核酸等）の凍結乾燥プロセス開発において、一次乾燥温度設定やバッチ間均一性を担保するための重要なプロセスパラメータ（CPP）設計の根拠を提供。"
+      ]
+    },
+    {
+      "title_ja": "長期保存および熱ストレス下におけるRSVウイルス様粒子（VLP）ワクチンの免疫原性と保護効果",
+      "original_title": "Immunogenicity and protective efficacy of a respiratory syncytial virus virus-like particle vaccine following long-term storage and thermal stress",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0022354926004752?dgcid=rss_sd_all",
+      "source": "Journal of Pharmaceutical Sciences",
+      "category_tag": "製剤・物性解析",
+      "points": [
+        "RSVのVLPワクチン候補を用い、長期保管条件および過酷熱ストレス環境下におけるタンパク質高次構造・形態安定性と生体内免疫原性の推移を評価。",
+        "熱ストレスに伴う抗原タンパク質の部分的アンフォールディングや凝集が特定の保管条件下で観察される一方、適切な製剤処方により中和抗体誘導能とウイルス攻撃に対する防御能が長期間維持されることを実証。",
+        "コールドチェーン依存低減を目指す高分子量バイオ医薬品・ナノ粒子ワクチンの安定化処方設計およびストレス安定性試験（CMC安定性プロファイル）の指針を提供。"
+      ]
+    },
+    {
+      "title_ja": "長期作用型PLGAマイクロスフィアのモデルベース戦略：ブレクスピプラゾールをモデル薬物としたイヌ-ヒト間トランスレーションとモデル相関",
+      "original_title": "A model-informed strategy for long-acting PLGA microspheres: Dog-to-human translation and model-to-model correlation using brexpiprazole as a model drug",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0168365926009521?dgcid=rss_sd_all",
+      "source": "Journal of Controlled Release",
+      "category_tag": "製剤・DDS",
+      "points": [
+        "ブレクスピプラゾールを封入した長期作用型PLGAマイクロスフィア注射剤について、イヌPKデータからヒト血中動態を予測するPBPK（生理学的薬物動態）モデルアプローチを構築。",
+        "in vitro放出プロファイル、ポリマー加水分解速度、生体組織応答（局所炎症・被膜形成）を統合し、動物種間での放出ラグタイムやクリアランスの差異を補正するスケーリング法を実証。",
+        "持続性注射製剤（LAI）の開発期間短縮と、臨床開発初期における目標放出プロファイルおよび製剤規格（CQA）の設定根拠として極めて有用。"
+      ]
+    },
+    {
+      "title_ja": "肺投与後のオクトレオチド粘膜吸収向上のための複合戦略：噴霧乾燥デキストラン硫酸ベースイオン対複合体",
+      "original_title": "Spray dried dextran sulphate-based ion-pair complex: a composite strategy for enhancing octreotide mucosal absorption following lung administration",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0378517326012007?dgcid=rss_sd_all",
+      "source": "International Journal of Pharmaceutics",
+      "category_tag": "製剤・物性解析",
+      "points": [
+        "ペプチド医薬オクトレオチドの肺吸入送達効率を高めるため、陰イオン性多糖デキストラン硫酸とのイオン対（疎水性複合体）を形成させ、噴霧乾燥により吸入用微粒子（DPI）を作製。",
+        "イオン対形成により粘膜透過性が向上し、良好なエアロゾル特性（微粒子分画FPFの向上）と肺上皮を介したバイオアベイラビリティの顕著な改善を達成。",
+        "ペプチド・バイオ医薬品の非侵襲的投与ルート開発において、噴霧乾燥条件の最適化と静電的複合体形成を用いた製剤化アプローチの有用性を提示。"
+      ]
+    }
+  ]
+}

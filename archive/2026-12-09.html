@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CMC News Daily — 2026/12/09 (Wed)</title>
+  <style>
+    :root {
+      --bg: #f8f9fa;
+      --card-bg: #ffffff;
+      --text: #1a1a2e;
+      --muted: #6c757d;
+      --accent: #2563eb;
+      --border: #e2e8f0;
+      --dds:      #16a34a;
+      --analysis: #7c3aed;
+      --bio:      #0284c7;
+      --cmc:      #d97706;
+      --default:  #475569;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans JP", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    header {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 100%);
+      color: #fff;
+      padding: 2rem 1rem;
+      text-align: center;
+    }
+    header h1 { font-size: 1.8rem; font-weight: 800; letter-spacing: -0.02em; }
+    header p  { margin-top: 0.4rem; opacity: 0.8; font-size: 0.95rem; }
+    .date-badge {
+      display: inline-block;
+      margin-top: 0.7rem;
+      background: rgba(255,255,255,0.15);
+      border-radius: 9999px;
+      padding: 0.2rem 1rem;
+      font-size: 0.85rem;
+    }
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 2rem 1rem 4rem;
+    }
+    .article-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.4rem 1.6rem;
+      margin-bottom: 1.2rem;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+      transition: box-shadow 0.2s;
+    }
+    .article-card:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.10); }
+    .card-header {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      margin-bottom: 0.6rem;
+    }
+    .badge {
+      display: inline-block;
+      padding: 0.15rem 0.7rem;
+      border-radius: 9999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: #fff;
+    }
+    .badge-dds      { background: var(--dds); }
+    .badge-analysis { background: var(--analysis); }
+    .badge-bio      { background: var(--bio); }
+    .badge-cmc      { background: var(--cmc); }
+    .badge-default  { background: var(--default); }
+    .source-label {
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-left: auto;
+    }
+    .article-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 0.25rem;
+      line-height: 1.4;
+    }
+    .article-title a {
+      color: var(--text);
+      text-decoration: none;
+    }
+    .article-title a:hover { color: var(--accent); text-decoration: underline; }
+    .original-title {
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-bottom: 0.6rem;
+      font-style: italic;
+    }
+    .points-list {
+      list-style: none;
+      padding: 0;
+      margin-bottom: 0.8rem;
+    }
+    .points-list li {
+      padding: 0.18rem 0 0.18rem 1.2rem;
+      position: relative;
+      font-size: 0.9rem;
+      color: #334155;
+    }
+    .points-list li::before {
+      content: "•";
+      position: absolute;
+      left: 0.2rem;
+      color: var(--accent);
+      font-weight: bold;
+    }
+    .read-more {
+      display: inline-block;
+      font-size: 0.82rem;
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .read-more:hover { text-decoration: underline; }
+    .archive-nav {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1rem 1.4rem;
+      margin-top: 2rem;
+    }
+    .archive-nav h3 {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 0.6rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .archive-links { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .archive-links a {
+      display: inline-block;
+      padding: 0.25rem 0.8rem;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 0.82rem;
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .archive-links a:hover { background: var(--accent); color: #fff; }
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.78rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+    @media (max-width: 600px) {
+      header h1 { font-size: 1.3rem; }
+      .article-card { padding: 1rem 1.1rem; }
+    }
+</style>
+</head>
+<body>
+  <header>
+    <h1>🧬 CMC News Daily</h1>
+    <p>バイオ医薬品・製剤 最新論文ダイジェスト</p>
+    <span class="date-badge">📅 2026/12/09 (Wed) ／ 7 件</span>
+  </header>
+  <main>
+    
+    <article class="article-card" id="article-1">
+      <div class="card-header">
+        <span class="badge badge-dds">💊 製剤・DDS</span>
+        <span class="source-label">Advanced Drug Delivery Reviews</span>
+      </div>
+      <h2 class="article-title">
+        <a href="https://www.sciencedirect.com/science/article/pii/S0169409X26002371?dgcid=rss_sd_all" target="_blank" rel="noopener">脂質ナノ粒子（LNP）とその次世代型：高密度組織浸透と臨床応用への設計原理</a>
+      </h2>
+      <p class="original-title">原題: Lipid nanoparticles and their successors: Design principles for dense tissue penetration and clinical translation</p>
+      <ul class="points-list">
+        <li>mRNAワクチンで確立されたLNP技術を腫瘍間質や脳などの高密度組織へ深部浸透させるための構造的要件と次世代担体の設計原理を包括的に総括。</li>
+<li>粒子サイズ、表面電荷、PEGモル比や脱落キネティクス、イオン化性脂質のpKa制御が組織透過性および細胞内エンドソーム脱出効率に与える影響を機構論的に整理。</li>
+<li>肝外標的化（肝臓以外へのデリバリー）や局所投与製剤の処方最適化、スケールアップ製造および物理化学的安定性（CMC）確立に向けた重要品質特性（CQA）の指針を提示。</li>
+      </ul>
+      <a class="read-more" href="https://www.sciencedirect.com/science/article/pii/S0169409X26002371?dgcid=rss_sd_all" target="_blank" rel="noopener">原文を読む →</a>
+    </article>
+
+
+    <article class="article-card" id="article-2">
+      <div class="card-header">
+        <span class="badge badge-dds">💊 製剤・DDS</span>
+        <span class="source-label">Advanced Drug Delivery Reviews</span>
+      </div>
+      <h2 class="article-title">
+        <a href="https://www.sciencedirect.com/science/article/pii/S0169409X26002383?dgcid=rss_sd_all" target="_blank" rel="noopener">非ウイルス性遺伝子送達における機構ベースのIVIVC：ナノ粒子の構造変化から治療作用まで</a>
+      </h2>
+      <p class="original-title">原題: Toward mechanism-informed IVIVC in non-viral gene delivery: From nanoparticle transformation to therapeutic action</p>
+      <ul class="points-list">
+        <li>LNPやポリプレックスなどの非ウイルス性核酸送達システムにおける、生体内投与後の物理的変性・コロナ形成・崩壊挙動を考慮したin vitro-in vivo相関性（IVIVC）構築の枠組みを議論。</li>
+<li>生体模倣環境（血清タンパク質共存下やせん断応力下）でのナノ粒子凝集・再構成ダイナミクスと、それに伴う細胞内取り込み・エンドソーム脱出能の相関モデルを体系化。</li>
+<li>従来の単純な放出試験を超えて、核酸製剤の生体内有効性を高精度に予測するための新規直交分析系およびCMC評価基準の必要性を強調。</li>
+      </ul>
+      <a class="read-more" href="https://www.sciencedirect.com/science/article/pii/S0169409X26002383?dgcid=rss_sd_all" target="_blank" rel="noopener">原文を読む →</a>
+    </article>
+
+
+    <article class="article-card" id="article-3">
+      <div class="card-header">
+        <span class="badge badge-bio">🧬 抗体・バイオプロセス</span>
+        <span class="source-label">Journal of Controlled Release</span>
+      </div>
+      <h2 class="article-title">
+        <a href="https://www.sciencedirect.com/science/article/pii/S0168365926009302?dgcid=rss_sd_all" target="_blank" rel="noopener">免疫調節剤としての抗体薬物複合体（ADC）：現状、課題、展望</a>
+      </h2>
+      <p class="original-title">原題: Antibody-drug conjugates as immune modulators: current landscape, challenges, and opportunities</p>
+      <ul class="points-list">
+        <li>従来の殺細胞性ペイロード担持ADCから発展し、免疫チェックポイント阻害剤や免疫アゴニスト（STING/TLR等）を結合させた新規免疫調節型ADC（ISACなど）の設計戦略をレビュー。</li>
+<li>標的結合親和性、リンカーの安定性と切断機構（プロテアーゼ/pH依存性）、薬物抗体比（DAR）の厳密な制御が全身性毒性回避と標的特異的免疫賦活の両立に果たす役割を詳述。</li>
+<li>不均一な凝集や分解リスクを抑えつつ一定のDARプロファイルを確保するためのバイオプロセス接合技術および分析・品質管理（CMC）上の課題を提示。</li>
+      </ul>
+      <a class="read-more" href="https://www.sciencedirect.com/science/article/pii/S0168365926009302?dgcid=rss_sd_all" target="_blank" rel="noopener">原文を読む →</a>
+    </article>
+
+
+    <article class="article-card" id="article-4">
+      <div class="card-header">
+        <span class="badge badge-analysis">🔬 製剤・物性解析</span>
+        <span class="source-label">Journal of Pharmaceutical Sciences</span>
+      </div>
+      <h2 class="article-title">
+        <a href="https://www.sciencedirect.com/science/article/pii/S0022354926004697?dgcid=rss_sd_all" target="_blank" rel="noopener">トレハロース-水系の二次ガラス転移に対する凍結条件の影響と凍結乾燥ケーキ物性への影響</a>
+      </h2>
+      <p class="original-title">原題: Influence of freezing conditions on secondary glass transition of trehalose-water system and its impact on lyophilized cake properties</p>
+      <ul class="points-list">
+        <li>バイオ医薬品の代表的凍結保護剤であるトレハロース水溶液を対象に、冷却速度やアニーリングなどの凍結条件が凍結濃縮相の二次ガラス転移（Tg'）および最終ケーキ構造に及ぼす影響を熱分析により検証。</li>
+<li>特定の過冷却度および冷却プロファイルによりTg'がシフトし、凍結乾燥ケーキの比表面積、再溶解性、および微細な収縮・コラプス挙動が直接的に左右されることを実証。</li>
+<li>バイオ医薬品（タンパク質・核酸等）の凍結乾燥プロセス開発において、一次乾燥温度設定やバッチ間均一性を担保するための重要なプロセスパラメータ（CPP）設計の根拠を提供。</li>
+      </ul>
+      <a class="read-more" href="https://www.sciencedirect.com/science/article/pii/S0022354926004697?dgcid=rss_sd_all" target="_blank" rel="noopener">原文を読む →</a>
+    </article>
+
+
+    <article class="article-card" id="article-5">
+      <div class="card-header">
+        <span class="badge badge-analysis">🔬 製剤・物性解析</span>
+        <span class="source-label">Journal of Pharmaceutical Sciences</span>
+      </div>
+      <h2 class="article-title">
+        <a href="https://www.sciencedirect.com/science/article/pii/S0022354926004752?dgcid=rss_sd_all" target="_blank" rel="noopener">長期保存および熱ストレス下におけるRSVウイルス様粒子（VLP）ワクチンの免疫原性と保護効果</a>
+      </h2>
+      <p class="original-title">原題: Immunogenicity and protective efficacy of a respiratory syncytial virus virus-like particle vaccine following long-term storage and thermal stress</p>
+      <ul class="points-list">
+        <li>RSVのVLPワクチン候補を用い、長期保管条件および過酷熱ストレス環境下におけるタンパク質高次構造・形態安定性と生体内免疫原性の推移を評価。</li>
+<li>熱ストレスに伴う抗原タンパク質の部分的アンフォールディングや凝集が特定の保管条件下で観察される一方、適切な製剤処方により中和抗体誘導能とウイルス攻撃に対する防御能が長期間維持されることを実証。</li>
+<li>コールドチェーン依存低減を目指す高分子量バイオ医薬品・ナノ粒子ワクチンの安定化処方設計およびストレス安定性試験（CMC安定性プロファイル）の指針を提供。</li>
+      </ul>
+      <a class="read-more" href="https://www.sciencedirect.com/science/article/pii/S0022354926004752?dgcid=rss_sd_all" target="_blank" rel="noopener">原文を読む →</a>
+    </article>
+
+
+    <article class="article-card" id="article-6">
+      <div class="card-header">
+        <span class="badge badge-dds">💊 製剤・DDS</span>
+        <span class="source-label">Journal of Controlled Release</span>
+      </div>
+      <h2 class="article-title">
+        <a href="https://www.sciencedirect.com/science/article/pii/S0168365926009521?dgcid=rss_sd_all" target="_blank" rel="noopener">長期作用型PLGAマイクロスフィアのモデルベース戦略：ブレクスピプラゾールをモデル薬物としたイヌ-ヒト間トランスレーションとモデル相関</a>
+      </h2>
+      <p class="original-title">原題: A model-informed strategy for long-acting PLGA microspheres: Dog-to-human translation and model-to-model correlation using brexpiprazole as a model drug</p>
+      <ul class="points-list">
+        <li>ブレクスピプラゾールを封入した長期作用型PLGAマイクロスフィア注射剤について、イヌPKデータからヒト血中動態を予測するPBPK（生理学的薬物動態）モデルアプローチを構築。</li>
+<li>in vitro放出プロファイル、ポリマー加水分解速度、生体組織応答（局所炎症・被膜形成）を統合し、動物種間での放出ラグタイムやクリアランスの差異を補正するスケーリング法を実証。</li>
+<li>持続性注射製剤（LAI）の開発期間短縮と、臨床開発初期における目標放出プロファイルおよび製剤規格（CQA）の設定根拠として極めて有用。</li>
+      </ul>
+      <a class="read-more" href="https://www.sciencedirect.com/science/article/pii/S0168365926009521?dgcid=rss_sd_all" target="_blank" rel="noopener">原文を読む →</a>
+    </article>
+
+
+    <article class="article-card" id="article-7">
+      <div class="card-header">
+        <span class="badge badge-analysis">🔬 製剤・物性解析</span>
+        <span class="source-label">International Journal of Pharmaceutics</span>
+      </div>
+      <h2 class="article-title">
+        <a href="https://www.sciencedirect.com/science/article/pii/S0378517326012007?dgcid=rss_sd_all" target="_blank" rel="noopener">肺投与後のオクトレオチド粘膜吸収向上のための複合戦略：噴霧乾燥デキストラン硫酸ベースイオン対複合体</a>
+      </h2>
+      <p class="original-title">原題: Spray dried dextran sulphate-based ion-pair complex: a composite strategy for enhancing octreotide mucosal absorption following lung administration</p>
+      <ul class="points-list">
+        <li>ペプチド医薬オクトレオチドの肺吸入送達効率を高めるため、陰イオン性多糖デキストラン硫酸とのイオン対（疎水性複合体）を形成させ、噴霧乾燥により吸入用微粒子（DPI）を作製。</li>
+<li>イオン対形成により粘膜透過性が向上し、良好なエアロゾル特性（微粒子分画FPFの向上）と肺上皮を介したバイオアベイラビリティの顕著な改善を達成。</li>
+<li>ペプチド・バイオ医薬品の非侵襲的投与ルート開発において、噴霧乾燥条件の最適化と静電的複合体形成を用いた製剤化アプローチの有用性を提示。</li>
+      </ul>
+      <a class="read-more" href="https://www.sciencedirect.com/science/article/pii/S0378517326012007?dgcid=rss_sd_all" target="_blank" rel="noopener">原文を読む →</a>
+    </article>
+
+    
+        <nav class="archive-nav">
+          <h3>📅 過去アーカイブ</h3>
+          <div class="archive-links"><a href="archive/2026-09-22.html">2026-09-22</a></div>
+        </nav>
+  </main>
+  <footer>
+    自動生成: Gemini API + GitHub Actions ／ ソース: JPharmSci, JCR, ADDR, EJPB, IJP, Molecular Pharmaceutics, mAbs, B&amp;B 等
+  </footer>
+</body>
+</html>
