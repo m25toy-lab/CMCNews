@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CMC News Daily — 2026/12/10 (Thu)</title>
+  <style>
+    :root {
+      --bg: #f8f9fa;
+      --card-bg: #ffffff;
+      --text: #1a1a2e;
+      --muted: #6c757d;
+      --accent: #2563eb;
+      --border: #e2e8f0;
+      --dds:      #16a34a;
+      --analysis: #7c3aed;
+      --bio:      #0284c7;
+      --cmc:      #d97706;
+      --default:  #475569;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans JP", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    header {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 100%);
+      color: #fff;
+      padding: 2rem 1rem;
+      text-align: center;
+    }
+    header h1 { font-size: 1.8rem; font-weight: 800; letter-spacing: -0.02em; }
+    header p  { margin-top: 0.4rem; opacity: 0.8; font-size: 0.95rem; }
+    .date-badge {
+      display: inline-block;
+      margin-top: 0.7rem;
+      background: rgba(255,255,255,0.15);
+      border-radius: 9999px;
+      padding: 0.2rem 1rem;
+      font-size: 0.85rem;
+    }
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 2rem 1rem 4rem;
+    }
+    .article-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.4rem 1.6rem;
+      margin-bottom: 1.2rem;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+      transition: box-shadow 0.2s;
+    }
+    .article-card:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.10); }
+    .card-header {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      margin-bottom: 0.6rem;
+    }
+    .badge {
+      display: inline-block;
+      padding: 0.15rem 0.7rem;
+      border-radius: 9999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: #fff;
+    }
+    .badge-dds      { background: var(--dds); }
+    .badge-analysis { background: var(--analysis); }
+    .badge-bio      { background: var(--bio); }
+    .badge-cmc      { background: var(--cmc); }
+    .badge-default  { background: var(--default); }
+    .source-label {
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-left: auto;
+    }
+    .article-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 0.25rem;
+      line-height: 1.4;
+    }
+    .article-title a {
+      color: var(--text);
+      text-decoration: none;
+    }
+    .article-title a:hover { color: var(--accent); text-decoration: underline; }
+    .original-title {
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-bottom: 0.6rem;
+      font-style: italic;
+    }
+    .points-list {
+      list-style: none;
+      padding: 0;
+      margin-bottom: 0.8rem;
+    }
+    .points-list li {
+      padding: 0.18rem 0 0.18rem 1.2rem;
+      position: relative;
+      font-size: 0.9rem;
+      color: #334155;
+    }
+    .points-list li::before {
+      content: "•";
+      position: absolute;
+      left: 0.2rem;
+      color: var(--accent);
+      font-weight: bold;
+    }
+    .read-more {
+      display: inline-block;
+      font-size: 0.82rem;
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .read-more:hover { text-decoration: underline; }
+    .archive-nav {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1rem 1.4rem;
+      margin-top: 2rem;
+    }
+    .archive-nav h3 {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 0.6rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .archive-links { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .archive-links a {
+      display: inline-block;
+      padding: 0.25rem 0.8rem;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 0.82rem;
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .archive-links a:hover { background: var(--accent); color: #fff; }
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.78rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+    @media (max-width: 600px) {
+      header h1 { font-size: 1.3rem; }
+      .article-card { padding: 1rem 1.1rem; }
+    }
+</style>
+</head>
+<body>
+  <header>
+    <h1>🧬 CMC News Daily</h1>
+    <p>バイオ医薬品・製剤 最新論文ダイジェスト</p>
+    <span class="date-badge">📅 2026/12/10 (Thu) ／ 8 件</span>
+  </header>
+  <main>
+    
+    <article class="article-card" id="article-1">
+      <div class="card-header">
+        <span class="badge badge-bio">🧬 抗体・バイオプロセス</span>
+        <span class="source-label">Biotechnology and Bioengineering (B&B)</span>
+      </div>
+      <h2 class="article-title">
+        <a href="https://analyticalsciencejournals.onlinelibrary.wiley.com/doi/10.1002/bit.70467?af=R" target="_blank" rel="noopener">CHO細胞の灌流培養におけるプロセス条件、エピゲノム特性、生産性および抗体凝集の関連性</a>
+      </h2>
+      <p class="original-title">原題: Global Epigenomic Signatures Link Process Conditions to Productivity and Antibody Aggregation in CHO Perfusion Culture</p>
+      <ul class="points-list">
+        <li>灌流培養（Perfusion culture）におけるプロセス条件が、CHO細胞のグローバルなエピゲノム（ヒストン修飾等）に与える影響を解析した研究。</li>
+<li>特定の培養条件が生産性向上だけでなく、抗体の凝集（Aggregation）リスクに関連するエピゲノムシグネチャーを誘発することを明らかにした。</li>
+<li>バイオプロセスの最適化において、細胞の遺伝子発現制御レベルから品質属性（CQA）を予測・制御するための新たな知見を提供する。</li>
+      </ul>
+      <a class="read-more" href="https://analyticalsciencejournals.onlinelibrary.wiley.com/doi/10.1002/bit.70467?af=R" target="_blank" rel="noopener">原文を読む →</a>
+    </article>
+
+
+    <article class="article-card" id="article-2">
+      <div class="card-header">
+        <span class="badge badge-bio">🧬 抗体・バイオプロセス</span>
+        <span class="source-label">Biotechnology and Bioengineering (B&B)</span>
+      </div>
+      <h2 class="article-title">
+        <a href="https://analyticalsciencejournals.onlinelibrary.wiley.com/doi/10.1002/bit.70463?af=R" target="_blank" rel="noopener">細胞質内で自己複製するRNAベクターを用いたCHO細胞での持続的な抗体発現</a>
+      </h2>
+      <p class="original-title">原題: Sustained Antibody Expression in CHO Cells Using a Cytoplasmically Self‐Replicating RNA Vector</p>
+      <ul class="points-list">
+        <li>ゲノム挿入を必要とせず、細胞質内で自己複製するRNAベクターを用いた新しいCHO細胞発現系の構築を目的とした研究。</li>
+<li>従来のプラスミド一過性発現よりも長期間、安定して高い抗体産生能を維持できることを実証した。</li>
+<li>細胞株構築の迅速化や、ゲノム編集に伴う不均一性リスクを回避する次世代のバイオ医薬品製造プラットフォームとしての可能性を示唆している。</li>
+      </ul>
+      <a class="read-more" href="https://analyticalsciencejournals.onlinelibrary.wiley.com/doi/10.1002/bit.70463?af=R" target="_blank" rel="noopener">原文を読む →</a>
+    </article>
+
+
+    <article class="article-card" id="article-3">
+      <div class="card-header">
+        <span class="badge badge-bio">🧬 抗体・バイオプロセス</span>
+        <span class="source-label">mAbs</span>
+      </div>
+      <h2 class="article-title">
+        <a href="https://tandfonline.com/doi/full/10.1080/19420862.2026.2769699?af=R" target="_blank" rel="noopener">創薬早期段階における臨床免疫原性の予測モデリング</a>
+      </h2>
+      <p class="original-title">原題: Predictive modeling of clinical immunogenicity in the early stages of drug development</p>
+      <ul class="points-list">
+        <li>バイオ医薬品の開発早期において、臨床での抗薬物抗体（ADA）産生リスクを予測するための計算科学的・実験的アプローチをレビュー。</li>
+<li>in silico予測ツールとin vitro免疫アッセイを組み合わせた、免疫原性リスク評価の最新のフレームワークを提示している。</li>
+<li>リード最適化段階での候補選択を改善し、臨床試験での失敗リスクを低減するためのCMC戦略に直結する内容である。</li>
+      </ul>
+      <a class="read-more" href="https://tandfonline.com/doi/full/10.1080/19420862.2026.2769699?af=R" target="_blank" rel="noopener">原文を読む →</a>
+    </article>
+
+
+    <article class="article-card" id="article-4">
+      <div class="card-header">
+        <span class="badge badge-dds">💊 製剤・DDS</span>
+        <span class="source-label">Advanced Drug Delivery Reviews (ADDR)</span>
+      </div>
+      <h2 class="article-title">
+        <a href="https://www.sciencedirect.com/science/article/pii/S0169409X26002371?dgcid=rss_sd_all" target="_blank" rel="noopener">脂質ナノ粒子（LNP）とその次世代技術：緻密な組織への浸透と臨床転用のための設計原理</a>
+      </h2>
+      <p class="original-title">原題: Lipid nanoparticles and their successors: Design principles for dense tissue penetration and clinical translation</p>
+      <ul class="points-list">
+        <li>核酸医薬等のデリバリーに用いられるLNPについて、腫瘍や線維化組織などの緻密な組織への浸透性を高めるための設計指針を概説。</li>
+<li>粒径、表面電荷、PEG修飾密度、および脂質組成が組織内拡散と細胞取り込みに与える影響を物理化学的視点から詳述している。</li>
+<li>LNPのバイオディストリビューション改善と、臨床における治療効果最大化のための製剤設計の最適化に寄与する。</li>
+      </ul>
+      <a class="read-more" href="https://www.sciencedirect.com/science/article/pii/S0169409X26002371?dgcid=rss_sd_all" target="_blank" rel="noopener">原文を読む →</a>
+    </article>
+
+
+    <article class="article-card" id="article-5">
+      <div class="card-header">
+        <span class="badge badge-dds">💊 製剤・DDS</span>
+        <span class="source-label">Advanced Drug Delivery Reviews (ADDR)</span>
+      </div>
+      <h2 class="article-title">
+        <a href="https://www.sciencedirect.com/science/article/pii/S0169409X26002383?dgcid=rss_sd_all" target="_blank" rel="noopener">非ウイルス性遺伝子デリバリーにおけるメカニズムに基づいたIVIVCの構築：ナノ粒子の変換から治療作用まで</a>
+      </h2>
+      <p class="original-title">原題: Toward mechanism-informed IVIVC in non-viral gene delivery: From nanoparticle transformation to therapeutic action</p>
+      <ul class="points-list">
+        <li>LNP等の非ウイルス性ナノ粒子製剤において、in vitroの特性（放出、崩壊）とin vivoの挙動（遺伝子発現）の相関性（IVIVC）を構築する手法を提案。</li>
+<li>生体内でのナノ粒子の構造変化やエンドソーム脱出などの生物学的プロセスをモデルに組み込む重要性を強調している。</li>
+<li>品質管理試験としての溶出・放出試験の設定や、バイオベター開発における予測精度の向上に資する。</li>
+      </ul>
+      <a class="read-more" href="https://www.sciencedirect.com/science/article/pii/S0169409X26002383?dgcid=rss_sd_all" target="_blank" rel="noopener">原文を読む →</a>
+    </article>
+
+
+    <article class="article-card" id="article-6">
+      <div class="card-header">
+        <span class="badge badge-analysis">🔬 製剤・物性解析</span>
+        <span class="source-label">Journal of Pharmaceutical Sciences (JPharmSci)</span>
+      </div>
+      <h2 class="article-title">
+        <a href="https://www.sciencedirect.com/science/article/pii/S0022354926004697?dgcid=rss_sd_all" target="_blank" rel="noopener">トレハロース-水系における二次ガラス転移が凍結乾燥ケーキの特性に与える影響</a>
+      </h2>
+      <p class="original-title">原題: Influence of freezing conditions on secondary glass transition of trehalose-water system and its impact on lyophilized cake properties</p>
+      <ul class="points-list">
+        <li>凍結乾燥製剤の保護剤として汎用されるトレハロースについて、凍結速度が二次ガラス転移温度（Tg''）や最終製品の物性に与える影響を調査。</li>
+<li>凍結条件の違いがアモルファス相の不均一性を生み、それがケーキの再溶解性や長期安定性に直結することを示した。</li>
+<li>バイオ医薬品の凍結乾燥プロセス（QbD）における冷却工程の最適化と、製品の品質安定化のための重要なパラメータを提示している。</li>
+      </ul>
+      <a class="read-more" href="https://www.sciencedirect.com/science/article/pii/S0022354926004697?dgcid=rss_sd_all" target="_blank" rel="noopener">原文を読む →</a>
+    </article>
+
+
+    <article class="article-card" id="article-7">
+      <div class="card-header">
+        <span class="badge badge-analysis">🔬 製剤・物性解析</span>
+        <span class="source-label">Journal of Pharmaceutical Sciences (JPharmSci)</span>
+      </div>
+      <h2 class="article-title">
+        <a href="https://www.sciencedirect.com/science/article/pii/S0022354926004752?dgcid=rss_sd_all" target="_blank" rel="noopener">長期保存および熱ストレス後における呼吸器合胞体ウイルス（RSV）ウイルス様粒子ワクチンの免疫原性と防御効果</a>
+      </h2>
+      <p class="original-title">原題: Immunogenicity and protective efficacy of a respiratory syncytial virus virus-like particle vaccine following long-term storage and thermal stress</p>
+      <ul class="points-list">
+        <li>RSV-VLPワクチンの長期安定性と、熱ストレスがその構造的完全性および免疫誘導能に与える影響を評価。</li>
+<li>過酷試験条件下でも一定の免疫原性が維持されることを確認しつつ、力価低下に関連する物理化学的変化を特定した。</li>
+<li>VLP製剤のコールドチェーン逸脱時の品質保証や、安定性の高い次世代ワクチン製剤の開発に有用なデータである。</li>
+      </ul>
+      <a class="read-more" href="https://www.sciencedirect.com/science/article/pii/S0022354926004752?dgcid=rss_sd_all" target="_blank" rel="noopener">原文を読む →</a>
+    </article>
+
+
+    <article class="article-card" id="article-8">
+      <div class="card-header">
+        <span class="badge badge-dds">💊 製剤・DDS</span>
+        <span class="source-label">Journal of Controlled Release (JCR)</span>
+      </div>
+      <h2 class="article-title">
+        <a href="https://www.sciencedirect.com/science/article/pii/S0168365926009521?dgcid=rss_sd_all" target="_blank" rel="noopener">徐放性PLGAマイクロスフィアのためのモデル駆動型戦略：イヌからヒトへの翻訳とモデル間相関</a>
+      </h2>
+      <p class="original-title">原題: A model-informed strategy for long-acting PLGA microspheres: Dog-to-human translation and model-to-model correlation using brexpiprazole as a model drug</p>
+      <ul class="points-list">
+        <li>ブレクスピプラゾールをモデル薬物とし、PLGAマイクロスフィアの放出挙動を動物（イヌ）からヒトへ予測するためのPBPKモデルを構築。</li>
+<li>in vitroの放出データとin vivoの吸収プロファイルを統合し、種差を考慮したスケーリング手法を確立した。</li>
+<li>長期間徐放性製剤の開発において、臨床試験の設計最適化や、製剤変更時の生物学的同等性予測に貢献する。</li>
+      </ul>
+      <a class="read-more" href="https://www.sciencedirect.com/science/article/pii/S0168365926009521?dgcid=rss_sd_all" target="_blank" rel="noopener">原文を読む →</a>
+    </article>
+
+    
+        <nav class="archive-nav">
+          <h3>📅 過去アーカイブ</h3>
+          <div class="archive-links"><a href="archive/2026-09-22.html">2026-09-22</a></div>
+        </nav>
+  </main>
+  <footer>
+    自動生成: Gemini API + GitHub Actions ／ ソース: JPharmSci, JCR, ADDR, EJPB, IJP, Molecular Pharmaceutics, mAbs, B&amp;B 等
+  </footer>
+</body>
+</html>
