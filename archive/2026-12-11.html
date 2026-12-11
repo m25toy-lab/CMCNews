@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CMC News Daily — 2026/12/11 (Fri)</title>
+  <style>
+    :root {
+      --bg: #f8f9fa;
+      --card-bg: #ffffff;
+      --text: #1a1a2e;
+      --muted: #6c757d;
+      --accent: #2563eb;
+      --border: #e2e8f0;
+      --dds:      #16a34a;
+      --analysis: #7c3aed;
+      --bio:      #0284c7;
+      --cmc:      #d97706;
+      --default:  #475569;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans JP", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    header {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 100%);
+      color: #fff;
+      padding: 2rem 1rem;
+      text-align: center;
+    }
+    header h1 { font-size: 1.8rem; font-weight: 800; letter-spacing: -0.02em; }
+    header p  { margin-top: 0.4rem; opacity: 0.8; font-size: 0.95rem; }
+    .date-badge {
+      display: inline-block;
+      margin-top: 0.7rem;
+      background: rgba(255,255,255,0.15);
+      border-radius: 9999px;
+      padding: 0.2rem 1rem;
+      font-size: 0.85rem;
+    }
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 2rem 1rem 4rem;
+    }
+    .article-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.4rem 1.6rem;
+      margin-bottom: 1.2rem;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+      transition: box-shadow 0.2s;
+    }
+    .article-card:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.10); }
+    .card-header {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      margin-bottom: 0.6rem;
+    }
+    .badge {
+      display: inline-block;
+      padding: 0.15rem 0.7rem;
+      border-radius: 9999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: #fff;
+    }
+    .badge-dds      { background: var(--dds); }
+    .badge-analysis { background: var(--analysis); }
+    .badge-bio      { background: var(--bio); }
+    .badge-cmc      { background: var(--cmc); }
+    .badge-default  { background: var(--default); }
+    .source-label {
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-left: auto;
+    }
+    .article-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 0.25rem;
+      line-height: 1.4;
+    }
+    .article-title a {
+      color: var(--text);
+      text-decoration: none;
+    }
+    .article-title a:hover { color: var(--accent); text-decoration: underline; }
+    .original-title {
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-bottom: 0.6rem;
+      font-style: italic;
+    }
+    .points-list {
+      list-style: none;
+      padding: 0;
+      margin-bottom: 0.8rem;
+    }
+    .points-list li {
+      padding: 0.18rem 0 0.18rem 1.2rem;
+      position: relative;
+      font-size: 0.9rem;
+      color: #334155;
+    }
+    .points-list li::before {
+      content: "•";
+      position: absolute;
+      left: 0.2rem;
+      color: var(--accent);
+      font-weight: bold;
+    }
+    .read-more {
+      display: inline-block;
+      font-size: 0.82rem;
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .read-more:hover { text-decoration: underline; }
+    .archive-nav {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1rem 1.4rem;
+      margin-top: 2rem;
+    }
+    .archive-nav h3 {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 0.6rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .archive-links { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .archive-links a {
+      display: inline-block;
+      padding: 0.25rem 0.8rem;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 0.82rem;
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .archive-links a:hover { background: var(--accent); color: #fff; }
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.78rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+    @media (max-width: 600px) {
+      header h1 { font-size: 1.3rem; }
+      .article-card { padding: 1rem 1.1rem; }
+    }
+</style>
+</head>
+<body>
+  <header>
+    <h1>🧬 CMC News Daily</h1>
+    <p>バイオ医薬品・製剤 最新論文ダイジェスト</p>
+    <span class="date-badge">📅 2026/12/11 (Fri) ／ 8 件</span>
+  </header>
+  <main>
+    
+    <article class="article-card" id="article-1">
+      <div class="card-header">
+        <span class="badge badge-dds">💊 製剤・DDS</span>
+        <span class="source-label">Advanced Drug Delivery Reviews</span>
+      </div>
+      <h2 class="article-title">
+        <a href="https://www.sciencedirect.com/science/article/pii/S0169409X26002383?dgcid=rss_sd_all" target="_blank" rel="noopener">非ウイルス性遺伝子送達における機構情報に基づくIVIVCの構築に向けて：ナノ粒子の変換から治療的作用まで</a>
+      </h2>
+      <p class="original-title">原題: Toward mechanism-informed IVIVC in non-viral gene delivery: From nanoparticle transformation to therapeutic action</p>
+      <ul class="points-list">
+        <li>非ウイルス性遺伝子送達システムにおける、体内動態や物理化学的変化を考慮した機構論的in vitro-in vivo相関（IVIVC）のアプローチを包括的に整理・レビューした。</li>
+<li>ナノ粒子の生体内での構造変換や細胞内移行プロセスが、最終的な遺伝子発現および治療効果に及ぼす影響を定量的に結びつけるモデル化の重要性を明らかにした。</li>
+<li>核酸医薬や遺伝子治療製剤のDDS設計において、開発初期段階からの予測性向上と、品質・有効性の担保につながるCMC戦略の基盤を提供する。</li>
+      </ul>
+      <a class="read-more" href="https://www.sciencedirect.com/science/article/pii/S0169409X26002383?dgcid=rss_sd_all" target="_blank" rel="noopener">原文を読む →</a>
+    </article>
+
+
+    <article class="article-card" id="article-2">
+      <div class="card-header">
+        <span class="badge badge-bio">🧬 抗体・バイオプロセス</span>
+        <span class="source-label">Journal of Bioscience and Bioengineering</span>
+      </div>
+      <h2 class="article-title">
+        <a href="https://www.sciencedirect.com/science/article/pii/S1389172326003373?dgcid=rss_sd_all" target="_blank" rel="noopener">チャイニーズハムスター卵巣細胞における浸透圧応答性プロモーターのスクリーニングとその抗体生産への応用</a>
+      </h2>
+      <p class="original-title">原題: Screening for osmotic-responsive promoters in Chinese hamster ovary cells and their application to antibody production</p>
+      <ul class="points-list">
+        <li>CHO（チャイニーズハムスター卵巣）細胞における浸透圧ストレス応答性プロモーターの網羅的なスクリーニングを実施し、その特性を評価した。</li>
+<li>選定されたプロモーターを利用することで、培養中の浸透圧変化をトリガーとした効率的な組み換え抗体生産の制御が可能であることを示した。</li>
+<li>バイオプロセスにおける宿主細胞エンジニアリングの新たなツールとして、培養工学的な生産性向上やプロセス最適化への実用的な応用が期待される。</li>
+      </ul>
+      <a class="read-more" href="https://www.sciencedirect.com/science/article/pii/S1389172326003373?dgcid=rss_sd_all" target="_blank" rel="noopener">原文を読む →</a>
+    </article>
+
+
+    <article class="article-card" id="article-3">
+      <div class="card-header">
+        <span class="badge badge-dds">💊 製剤・DDS</span>
+        <span class="source-label">Advanced Drug Delivery Reviews</span>
+      </div>
+      <h2 class="article-title">
+        <a href="https://www.sciencedirect.com/science/article/pii/S0169409X26002516?dgcid=rss_sd_all" target="_blank" rel="noopener">産業用製剤開発：機械学習応用のポテンシャルは？</a>
+      </h2>
+      <p class="original-title">原題: Industrial formulation development – any potential for application of machine learning?</p>
+      <ul class="points-list">
+        <li>製薬企業における工業的な製剤開発プロセスへの機械学習（ML）の適用可能性と、現状の課題について包括的に考察した。</li>
+<li>処方設計、物性予測、プロセス最適化におけるMLの具体的な活用事例を整理し、開発効率化やデザインスペース構築への貢献度を示した。</li>
+<li>製剤研究およびCMC領域におけるデジタル変革（DX）推進のための指針となり、QbD（Quality by Design）アプローチを加速させる。</li>
+      </ul>
+      <a class="read-more" href="https://www.sciencedirect.com/science/article/pii/S0169409X26002516?dgcid=rss_sd_all" target="_blank" rel="noopener">原文を読む →</a>
+    </article>
+
+
+    <article class="article-card" id="article-4">
+      <div class="card-header">
+        <span class="badge badge-analysis">🔬 製剤・物性解析</span>
+        <span class="source-label">Journal of Pharmaceutical Sciences</span>
+      </div>
+      <h2 class="article-title">
+        <a href="https://www.sciencedirect.com/science/article/pii/S0022354926004752?dgcid=rss_sd_all" target="_blank" rel="noopener">長期保存および熱ストレスが呼吸器合胞体ウイルス（RSV）ウイルス様粒子ワクチンの免疫原性と防御有効性に及ぼす影響</a>
+      </h2>
+      <p class="original-title">原題: Immunogenicity and protective efficacy of a respiratory syncytial virus virus-like particle vaccine following long-term storage and thermal stress</p>
+      <ul class="points-list">
+        <li>RSVウイルス様粒子（VLP）ワクチン製剤の長期保存および加速熱ストレス負荷後における物理化学的安定性ならびに免疫原性を評価した。</li>
+<li>熱ストレス環境下での構造的変化や免疫応答低下のリスクを実証し、VLP構造の維持がワクチンの防御有効性に直結することを明らかにした。</li>
+<li>バイオ医薬品・ワクチン製剤の品質評価、加速劣化試験の設計、およびコールドチェーン戦略の策定において重要な知見を提供する。</li>
+      </ul>
+      <a class="read-more" href="https://www.sciencedirect.com/science/article/pii/S0022354926004752?dgcid=rss_sd_all" target="_blank" rel="noopener">原文を読む →</a>
+    </article>
+
+
+    <article class="article-card" id="article-5">
+      <div class="card-header">
+        <span class="badge badge-dds">💊 製剤・DDS</span>
+        <span class="source-label">Journal of Controlled Release</span>
+      </div>
+      <h2 class="article-title">
+        <a href="https://www.sciencedirect.com/science/article/pii/S0168365926010229?dgcid=rss_sd_all" target="_blank" rel="noopener">受容体指向型リソソーム標的脂質ナノ粒子によるmRNAの迅速な送達とがんワクチン有効性の向上</a>
+      </h2>
+      <p class="original-title">原題: Receptor-directed lysosome-targeting lipid nanoparticles enable accelerated mRNA delivery and enhanced cancer vaccine efficacy</p>
+      <ul class="points-list">
+        <li>リソソーム標的化機能を付与した新規脂質ナノ粒子（LNP）を設計し、mRNAの効率的かつ迅速な細胞内送達システムを構築した。</li>
+<li>エンドソーム・リソソーム脱出の効率化により、mRNAの翻訳効率が飛躍的に向上し、in vivoでのがんワクチンとしての抗腫瘍効果が強化されることを実証した。</li>
+<li>核酸医薬およびmRNAワクチン製剤のキャリア設計において、細胞内動態制御による有効性向上のための新しいDDSデザイン戦略を提示する。</li>
+      </ul>
+      <a class="read-more" href="https://www.sciencedirect.com/science/article/pii/S0168365926010229?dgcid=rss_sd_all" target="_blank" rel="noopener">原文を読む →</a>
+    </article>
+
+
+    <article class="article-card" id="article-6">
+      <div class="card-header">
+        <span class="badge badge-analysis">🔬 製剤・物性解析</span>
+        <span class="source-label">International Journal of Pharmaceutics</span>
+      </div>
+      <h2 class="article-title">
+        <a href="https://www.sciencedirect.com/science/article/pii/S0378517326011634?dgcid=rss_sd_all" target="_blank" rel="noopener">コンドロイチン硫酸修飾脂質ナノ粒子による、腫瘍免疫原性の増強と適応免疫逃避の抑制を介した臨床的トリプル薬物化学免疫療法</a>
+      </h2>
+      <p class="original-title">原題: Chondroitin sulfate-functionalized lipid nanoparticles enable clinically inspired triple-drug chemo-immunotherapy by amplifying tumor immunogenicity and suppressing adaptive immune escape</p>
+      <ul class="points-list">
+        <li>コンドロイチン硫酸で機能化した脂質ナノ粒子を用いて、複数薬物の併用による化学免疫療法システムを開発した。</li>
+<li>腫瘍微小環境における免疫原性増幅と免疫逃避メカニズムの抑制を同時に達成し、優れた抗腫瘍シナジー効果を確認した。</li>
+<li>複合型ナノ医薬品の製剤化および薬物送達効率の最適化において、表面修飾技術のCMCおよび前臨床評価のベンチマークとなる。</li>
+      </ul>
+      <a class="read-more" href="https://www.sciencedirect.com/science/article/pii/S0378517326011634?dgcid=rss_sd_all" target="_blank" rel="noopener">原文を読む →</a>
+    </article>
+
+
+    <article class="article-card" id="article-7">
+      <div class="card-header">
+        <span class="badge badge-analysis">🔬 製剤・物性解析</span>
+        <span class="source-label">European Journal of Pharmaceutics and Biopharmaceutics</span>
+      </div>
+      <h2 class="article-title">
+        <a href="https://www.sciencedirect.com/science/article/pii/S0939641126003279?dgcid=rss_sd_all" target="_blank" rel="noopener">BCS-StackNet：コンフォーマル不確実性定量化を伴うBCS物性のスタッキングアンサンブル予測</a>
+      </h2>
+      <p class="original-title">原題: BCS-StackNet: Stacking ensemble prediction of BCS properties with conformal uncertainty quantification</p>
+      <ul class="points-list">
+        <li>生物薬学分類システム（BCS）に基づく薬物物性を高精度に予測するため、コンフォーマル予測による不確実性評価を統合したスタッキングアンサンブル機械学習モデルを構築した。</li>
+<li>従来の予測モデルに比べ、予測の信頼区間（不確実性）を伴うことで、分類精度および堅牢性が大幅に向上したことを示した。</li>
+<li>低分子医薬品のスクリーニングや物性プロファイリング、および製剤設計初期におけるリスク評価の効率化に寄与する。</li>
+      </ul>
+      <a class="read-more" href="https://www.sciencedirect.com/science/article/pii/S0939641126003279?dgcid=rss_sd_all" target="_blank" rel="noopener">原文を読む →</a>
+    </article>
+
+
+    <article class="article-card" id="article-8">
+      <div class="card-header">
+        <span class="badge badge-analysis">🔬 製剤・物性解析</span>
+        <span class="source-label">International Journal of Pharmaceutics</span>
+      </div>
+      <h2 class="article-title">
+        <a href="https://www.sciencedirect.com/science/article/pii/S0378517326011919?dgcid=rss_sd_all" target="_blank" rel="noopener">親油性SN38プロドラッグの脂質ベース製剤：全身ばく露の改善と消化管毒性の軽減を伴う経口送達の実現</a>
+      </h2>
+      <p class="original-title">原題: Lipid-based formulations of a lipophilic SN38 prodrug enable oral delivery with improved systemic exposure and reduced gastrointestinal toxicity</p>
+      <ul class="points-list">
+        <li>抗がん剤の活性代謝物である親油性SN38プロドラッグの経口吸収性を高めるため、最適な脂質ベース製剤（LBF）を開発した。</li>
+<li>消化管での局所毒性を抑えつつ、血中への移行性（全身ばく露）を大幅に改善することに成功した。</li>
+<li>難水溶性・高活性薬物の経口製剤化において、脂質製剤を活用した毒性回避とバイオアベイラビリティ向上の有効な設計指針を提供する。</li>
+      </ul>
+      <a class="read-more" href="https://www.sciencedirect.com/science/article/pii/S0378517326011919?dgcid=rss_sd_all" target="_blank" rel="noopener">原文を読む →</a>
+    </article>
+
+    
+        <nav class="archive-nav">
+          <h3>📅 過去アーカイブ</h3>
+          <div class="archive-links"><a href="archive/2026-09-22.html">2026-09-22</a></div>
+        </nav>
+  </main>
+  <footer>
+    自動生成: Gemini API + GitHub Actions ／ ソース: JPharmSci, JCR, ADDR, EJPB, IJP, Molecular Pharmaceutics, mAbs, B&amp;B 等
+  </footer>
+</body>
+</html>
