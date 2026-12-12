@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CMC News Daily — 2026/12/12 (Sat)</title>
+  <style>
+    :root {
+      --bg: #f8f9fa;
+      --card-bg: #ffffff;
+      --text: #1a1a2e;
+      --muted: #6c757d;
+      --accent: #2563eb;
+      --border: #e2e8f0;
+      --dds:      #16a34a;
+      --analysis: #7c3aed;
+      --bio:      #0284c7;
+      --cmc:      #d97706;
+      --default:  #475569;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans JP", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    header {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 100%);
+      color: #fff;
+      padding: 2rem 1rem;
+      text-align: center;
+    }
+    header h1 { font-size: 1.8rem; font-weight: 800; letter-spacing: -0.02em; }
+    header p  { margin-top: 0.4rem; opacity: 0.8; font-size: 0.95rem; }
+    .date-badge {
+      display: inline-block;
+      margin-top: 0.7rem;
+      background: rgba(255,255,255,0.15);
+      border-radius: 9999px;
+      padding: 0.2rem 1rem;
+      font-size: 0.85rem;
+    }
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 2rem 1rem 4rem;
+    }
+    .article-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.4rem 1.6rem;
+      margin-bottom: 1.2rem;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+      transition: box-shadow 0.2s;
+    }
+    .article-card:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.10); }
+    .card-header {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      margin-bottom: 0.6rem;
+    }
+    .badge {
+      display: inline-block;
+      padding: 0.15rem 0.7rem;
+      border-radius: 9999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: #fff;
+    }
+    .badge-dds      { background: var(--dds); }
+    .badge-analysis { background: var(--analysis); }
+    .badge-bio      { background: var(--bio); }
+    .badge-cmc      { background: var(--cmc); }
+    .badge-default  { background: var(--default); }
+    .source-label {
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-left: auto;
+    }
+    .article-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 0.25rem;
+      line-height: 1.4;
+    }
+    .article-title a {
+      color: var(--text);
+      text-decoration: none;
+    }
+    .article-title a:hover { color: var(--accent); text-decoration: underline; }
+    .original-title {
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-bottom: 0.6rem;
+      font-style: italic;
+    }
+    .points-list {
+      list-style: none;
+      padding: 0;
+      margin-bottom: 0.8rem;
+    }
+    .points-list li {
+      padding: 0.18rem 0 0.18rem 1.2rem;
+      position: relative;
+      font-size: 0.9rem;
+      color: #334155;
+    }
+    .points-list li::before {
+      content: "•";
+      position: absolute;
+      left: 0.2rem;
+      color: var(--accent);
+      font-weight: bold;
+    }
+    .read-more {
+      display: inline-block;
+      font-size: 0.82rem;
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .read-more:hover { text-decoration: underline; }
+    .archive-nav {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1rem 1.4rem;
+      margin-top: 2rem;
+    }
+    .archive-nav h3 {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 0.6rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .archive-links { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .archive-links a {
+      display: inline-block;
+      padding: 0.25rem 0.8rem;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 0.82rem;
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .archive-links a:hover { background: var(--accent); color: #fff; }
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.78rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+    @media (max-width: 600px) {
+      header h1 { font-size: 1.3rem; }
+      .article-card { padding: 1rem 1.1rem; }
+    }
+</style>
+</head>
+<body>
+  <header>
+    <h1>🧬 CMC News Daily</h1>
+    <p>バイオ医薬品・製剤 最新論文ダイジェスト</p>
+    <span class="date-badge">📅 2026/12/12 (Sat) ／ 10 件</span>
+  </header>
+  <main>
+    
+    <article class="article-card" id="article-1">
+      <div class="card-header">
+        <span class="badge badge-dds">💊 製剤・DDS</span>
+        <span class="source-label">Advanced Drug Delivery Reviews</span>
+      </div>
+      <h2 class="article-title">
+        <a href="https://www.sciencedirect.com/science/article/pii/S0169409X26002383?dgcid=rss_sd_all" target="_blank" rel="noopener">非ウイルス性遺伝子送達におけるメカニズムに基づくIVIVCの確立に向けて：ナノ粒子の生体内変容から治療効果まで</a>
+      </h2>
+      <p class="original-title">原題: Toward mechanism-informed IVIVC in non-viral gene delivery: From nanoparticle transformation to therapeutic action</p>
+      <ul class="points-list">
+        <li>脂質ナノ粒子（LNP）やポリマーナノ粒子などの非ウイルス性ベクターによる核酸・遺伝子送達におけるin vitro-in vivo相関（IVIVC）構築の課題と理論的枠組みを体系的にレビュー。</li>
+<li>生体液中でのタンパク質コロナ形成、エンドサイトーシス、エンドソーム脱出、細胞内核酸放出など、体内動態を規定する素過程の速度論的モデリングの重要性を提示。</li>
+<li>核酸医薬・遺伝子治療製剤のCQA（重要品質特性）設定およびバイオアベイラビリティ予測を可能にする次世代IVIVC/PBPK連携モデルのCMC開発指針を提供。</li>
+      </ul>
+      <a class="read-more" href="https://www.sciencedirect.com/science/article/pii/S0169409X26002383?dgcid=rss_sd_all" target="_blank" rel="noopener">原文を読む →</a>
+    </article>
+
+
+    <article class="article-card" id="article-2">
+      <div class="card-header">
+        <span class="badge badge-bio">🧬 抗体・バイオプロセス</span>
+        <span class="source-label">Journal of Pharmaceutical Sciences</span>
+      </div>
+      <h2 class="article-title">
+        <a href="https://www.sciencedirect.com/science/article/pii/S0022354926004752?dgcid=rss_sd_all" target="_blank" rel="noopener">長期間保存および熱ストレス下におけるRSウイルス様粒子（VLP）ワクチンの免疫原性と防御有効性</a>
+      </h2>
+      <p class="original-title">原題: Immunogenicity and protective efficacy of a respiratory syncytial virus virus-like particle vaccine following long-term storage and thermal stress</p>
+      <ul class="points-list">
+        <li>RSウイルス（RSV）に対するVLPワクチン製剤の長期低温保存および過酷熱ストレス条件下での物理化学的安定性と免疫原性の相関を評価。</li>
+<li>熱ストレス負荷後も一定期間構造的完全性と抗原性が維持され、マウスモデルにおいて中和抗体誘導能および感染防御効果が保持される限界条件を特定。</li>
+<li>コールドチェーン依存低減を目指すワクチン製剤設計、安定性評価試験、および保存可能期間（シェルフライフ）設定のための有用な安定性プロファイルを提供。</li>
+      </ul>
+      <a class="read-more" href="https://www.sciencedirect.com/science/article/pii/S0022354926004752?dgcid=rss_sd_all" target="_blank" rel="noopener">原文を読む →</a>
+    </article>
+
+
+    <article class="article-card" id="article-3">
+      <div class="card-header">
+        <span class="badge badge-bio">🧬 抗体・バイオプロセス</span>
+        <span class="source-label">Journal of Bioscience and Bioengineering</span>
+      </div>
+      <h2 class="article-title">
+        <a href="https://www.sciencedirect.com/science/article/pii/S1389172326003373?dgcid=rss_sd_all" target="_blank" rel="noopener">チャイニーズハムスター卵巣（CHO）細胞における浸透圧応答性プロモーターのスクリーニングと抗体生産への応用</a>
+      </h2>
+      <p class="original-title">原題: Screening for osmotic-responsive promoters in Chinese hamster ovary cells and their application to antibody production</p>
+      <ul class="points-list">
+        <li>抗体医薬品のアップストリーム工程において、培養高浸透圧負荷により誘導発現可能な新規CHO細胞内在性プロモーターを網羅的に同定・評価。</li>
+<li>浸透圧ストレス下で特異的に転写活性が向上するプロモーターを導入した発現系により、定常増殖期から生産期への移行に伴う組換え抗体の比生産速度（qP）を向上。</li>
+<li>二相性流加培養プロセスにおける誘導発現制御や、バイオリアクター培養工程の生産効率・収率最適化に資する宿主・ベクター工学的アプローチを提示。</li>
+      </ul>
+      <a class="read-more" href="https://www.sciencedirect.com/science/article/pii/S1389172326003373?dgcid=rss_sd_all" target="_blank" rel="noopener">原文を読む →</a>
+    </article>
+
+
+    <article class="article-card" id="article-4">
+      <div class="card-header">
+        <span class="badge badge-dds">💊 製剤・DDS</span>
+        <span class="source-label">Journal of Controlled Release</span>
+      </div>
+      <h2 class="article-title">
+        <a href="https://www.sciencedirect.com/science/article/pii/S0168365926010217?dgcid=rss_sd_all" target="_blank" rel="noopener">saRNA送達システムによるEml1の持続的活性化を介したラット脊髄損傷後の軸索再生促進</a>
+      </h2>
+      <p class="original-title">原題: Sustained activation of Eml1 via a saRNA delivery system promotes axonal regeneration after rat spinal cord injury</p>
+      <ul class="points-list">
+        <li>内在性遺伝子（Eml1）の持続的転写活性化を誘導する低分子活性化RNA（saRNA）を内包した非ウイルス性高分子ナノデリバリーシステムを開発・評価。</li>
+<li>ナノ粒子による核酸保護と高効率な細胞内送達により、脊髄局所での標的遺伝子の長期発現誘導を達成し、ラットモデルで運動機能と軸索再生の改善を確認。</li>
+<li>mRNAやsiRNAとは異なる作用機序を持つsaRNA医薬品の製剤化技術、粒子安定性、および局所送達用DDSキャリア設計への実用的示唆。</li>
+      </ul>
+      <a class="read-more" href="https://www.sciencedirect.com/science/article/pii/S0168365926010217?dgcid=rss_sd_all" target="_blank" rel="noopener">原文を読む →</a>
+    </article>
+
+
+    <article class="article-card" id="article-5">
+      <div class="card-header">
+        <span class="badge badge-dds">💊 製剤・DDS</span>
+        <span class="source-label">International Journal of Pharmaceutics</span>
+      </div>
+      <h2 class="article-title">
+        <a href="https://www.sciencedirect.com/science/article/pii/S0378517326011634?dgcid=rss_sd_all" target="_blank" rel="noopener">コンドロイチン硫酸機能化脂質ナノ粒子（LNP）によるトリプル併用化学免疫療法の実現：腫瘍免疫原性増強と獲得免疫逃避の抑制</a>
+      </h2>
+      <p class="original-title">原題: Chondroitin sulfate-functionalized lipid nanoparticles enable clinically inspired triple-drug chemo-immunotherapy by amplifying tumor immunogenicity and suppressing adaptive immune escape</p>
+      <ul class="points-list">
+        <li>CD44受容体標的性を持つコンドロイチン硫酸で表面修飾した脂質ナノ粒子（LNP）を用い、作用機序の異なる多剤を単一粒子に共内包する製剤プラットフォームを構築。</li>
+<li>均一なナノ粒子径と高い封入効率を実現し、免疫原性細胞死（ICD）の誘導と免疫チェックポイント抑制経路の遮断を同一標的部位で高効率に達成。</li>
+<li>複合製剤（Co-formulation）におけるLNP脂質組成の最適化手法や、多成分封入ナノ粒子の品質特性解析・物理化学的安定性制御の知見を提供。</li>
+      </ul>
+      <a class="read-more" href="https://www.sciencedirect.com/science/article/pii/S0378517326011634?dgcid=rss_sd_all" target="_blank" rel="noopener">原文を読む →</a>
+    </article>
+
+
+    <article class="article-card" id="article-6">
+      <div class="card-header">
+        <span class="badge badge-dds">💊 製剤・DDS</span>
+        <span class="source-label">Advanced Drug Delivery Reviews</span>
+      </div>
+      <h2 class="article-title">
+        <a href="https://www.sciencedirect.com/science/article/pii/S0169409X26002516?dgcid=rss_sd_all" target="_blank" rel="noopener">産業用製剤開発における機械学習の応用可能性：現状と展望</a>
+      </h2>
+      <p class="original-title">原題: Industrial formulation development – any potential for application of machine learning?</p>
+      <ul class="points-list">
+        <li>医薬品産業における製剤処方設計、賦形剤適合性予測、製造プロセス最適化に対する機械学習（ML）の適用事例と実用上の課題を総括。</li>
+<li>低分子からバイオ医薬品・ナノ粒子製剤に至るまで、少数の実験データからの転移学習やアクティブラーニングによるスクリーニング加速効果を検証。</li>
+<li>CMC開発におけるQuality by Design（QbD）へのML統合、データ整合性の担保、規制当局対応におけるモデル解釈性（XAI）の重要性を指摘。</li>
+      </ul>
+      <a class="read-more" href="https://www.sciencedirect.com/science/article/pii/S0169409X26002516?dgcid=rss_sd_all" target="_blank" rel="noopener">原文を読む →</a>
+    </article>
+
+
+    <article class="article-card" id="article-7">
+      <div class="card-header">
+        <span class="badge badge-dds">💊 製剤・DDS</span>
+        <span class="source-label">Journal of Controlled Release</span>
+      </div>
+      <h2 class="article-title">
+        <a href="https://www.sciencedirect.com/science/article/pii/S0168365926010278?dgcid=rss_sd_all" target="_blank" rel="noopener">PEG-b-PDLLAコポリマーライブラリ由来の機械学習封入マップを用いた難水溶性薬物向けミセル処方スクリーニング</a>
+      </h2>
+      <p class="original-title">原題: Machine learning-derived drug encapsulation maps from a PEG-<em>b</em>-PDLLA copolymer library guide micelle formulation screening for poorly soluble drugs</p>
+      <ul class="points-list">
+        <li>分子量やブロック比率の異なるPEG-b-PDLLAブロック共重合体ライブラリと機械学習を組み合わせ、難溶性薬物の高分子ミセルへの封入能予測マップを構築。</li>
+<li>分子記述子とポリマー物性から薬物ローディング効率と物理的安定性を高精度に予測し、実験的試行錯誤を大幅に低減した至適処方を抽出。</li>
+<li>高分子ナノ粒子製剤の処方設計期間短縮、ポリマー構造最適化、スケールアップ時における相溶性・安定性担保のCMCワークフローを提示。</li>
+      </ul>
+      <a class="read-more" href="https://www.sciencedirect.com/science/article/pii/S0168365926010278?dgcid=rss_sd_all" target="_blank" rel="noopener">原文を読む →</a>
+    </article>
+
+
+    <article class="article-card" id="article-8">
+      <div class="card-header">
+        <span class="badge badge-bio">🧬 抗体・バイオプロセス</span>
+        <span class="source-label">Journal of Bioscience and Bioengineering</span>
+      </div>
+      <h2 class="article-title">
+        <a href="https://www.sciencedirect.com/science/article/pii/S1389172326003397?dgcid=rss_sd_all" target="_blank" rel="noopener">ラパマイシン誘導性FRB-FKBPオリゴマー化を介した低親和性モジュールの親和性増強バインダーへの変換</a>
+      </h2>
+      <p class="original-title">原題: Converting low-affinity modules into affinity-enhanced binders through rapamycin-induced FRB-FKBP oligomerization</p>
+      <ul class="points-list">
+        <li>低分子ラパマイシンにより誘導されるFRB-FKBPヘテロ二量体・多量体化機構を利用し、低親和性タンパク質モジュールのアビディティ（多価結合力）を増強する技術を開発。</li>
+<li>単量体では結合親和性が不十分な結合ドメインを多価化することで、標的抗原に対する見かけの結合親和性と結合特異性を劇的に向上させることに成功。</li>
+<li>次世代バイスペシフィック抗体、人工バインダー、およびアフィニティークロマトグラフィー用リガンド分子の改変・設計への応用可能性を示唆。</li>
+      </ul>
+      <a class="read-more" href="https://www.sciencedirect.com/science/article/pii/S1389172326003397?dgcid=rss_sd_all" target="_blank" rel="noopener">原文を読む →</a>
+    </article>
+
+
+    <article class="article-card" id="article-9">
+      <div class="card-header">
+        <span class="badge badge-dds">💊 製剤・DDS</span>
+        <span class="source-label">Journal of Controlled Release</span>
+      </div>
+      <h2 class="article-title">
+        <a href="https://www.sciencedirect.com/science/article/pii/S0168365926009752?dgcid=rss_sd_all" target="_blank" rel="noopener">HIV予防と避妊を同時に達成する超持続性注射剤の非臨床安全性および薬物動態評価</a>
+      </h2>
+      <p class="original-title">原題: Preclinical safety and pharmacokinetics of an ultra-long-acting injectable formulation for dual HIV prevention and contraception</p>
+      <ul class="points-list">
+        <li>抗レトロウイルス薬と避妊ホルモンを長期にわたり持続放出する超持続性注射剤（LAI）インプラント/ナノ懸濁システムの生体適合性とPKプロファイルを非臨床試験で評価。</li>
+<li>単回投与後、数か月にわたって治療有効濃度を維持し、注射局所の組織毒性や全身性有害事象が極めて低いことを確認。</li>
+<li>持続性注射製剤（LAI）における初期バースト抑制技術、生分解性ポリマーの生体内分解挙動、およびCMC品質管理基準の策定に寄与。</li>
+      </ul>
+      <a class="read-more" href="https://www.sciencedirect.com/science/article/pii/S0168365926009752?dgcid=rss_sd_all" target="_blank" rel="noopener">原文を読む →</a>
+    </article>
+
+
+    <article class="article-card" id="article-10">
+      <div class="card-header">
+        <span class="badge badge-dds">💊 製剤・DDS</span>
+        <span class="source-label">Journal of Controlled Release</span>
+      </div>
+      <h2 class="article-title">
+        <a href="https://www.sciencedirect.com/science/article/pii/S0168365926010175?dgcid=rss_sd_all" target="_blank" rel="noopener">柔軟性リポソームは力学的適応と細胞外マトリックス再構築を介して卵巣癌腹膜播種における腫瘍浸透性を促進する</a>
+      </h2>
+      <p class="original-title">原題: Flexible liposomes promote tumor penetration through mechanical adaptation and extracellular matrix remodeling in ovarian cancer peritoneal metastasis</p>
+      <ul class="points-list">
+        <li>脂質膜の弾性と流動性を精密に調整した「柔軟性リポソーム」を開発し、緻密な間質圧と細胞外マトリックス（ECM）を有する腫瘍組織への深部浸透挙動を解析。</li>
+<li>高い変形能を有するリポソーム処方が、従来型リポソーム（剛性粒子）と比較して細胞間隙を通過し腫瘍深部へ均一に到達し、優れた治療効果を実証。</li>
+<li>ナノ製剤の膜物性（膜流動性・弾性率）の測定法および規格設定、腫瘍微小環境を考慮したリポソームCMC設計の重要性を提示。</li>
+      </ul>
+      <a class="read-more" href="https://www.sciencedirect.com/science/article/pii/S0168365926010175?dgcid=rss_sd_all" target="_blank" rel="noopener">原文を読む →</a>
+    </article>
+
+    
+        <nav class="archive-nav">
+          <h3>📅 過去アーカイブ</h3>
+          <div class="archive-links"><a href="archive/2026-09-22.html">2026-09-22</a></div>
+        </nav>
+  </main>
+  <footer>
+    自動生成: Gemini API + GitHub Actions ／ ソース: JPharmSci, JCR, ADDR, EJPB, IJP, Molecular Pharmaceutics, mAbs, B&amp;B 等
+  </footer>
+</body>
+</html>

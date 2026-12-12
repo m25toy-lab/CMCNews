@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-12",
+  "articles": [
+    {
+      "title_ja": "非ウイルス性遺伝子送達におけるメカニズムに基づくIVIVCの確立に向けて：ナノ粒子の生体内変容から治療効果まで",
+      "original_title": "Toward mechanism-informed IVIVC in non-viral gene delivery: From nanoparticle transformation to therapeutic action",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0169409X26002383?dgcid=rss_sd_all",
+      "source": "Advanced Drug Delivery Reviews",
+      "category_tag": "製剤・DDS",
+      "points": [
+        "脂質ナノ粒子（LNP）やポリマーナノ粒子などの非ウイルス性ベクターによる核酸・遺伝子送達におけるin vitro-in vivo相関（IVIVC）構築の課題と理論的枠組みを体系的にレビュー。",
+        "生体液中でのタンパク質コロナ形成、エンドサイトーシス、エンドソーム脱出、細胞内核酸放出など、体内動態を規定する素過程の速度論的モデリングの重要性を提示。",
+        "核酸医薬・遺伝子治療製剤のCQA（重要品質特性）設定およびバイオアベイラビリティ予測を可能にする次世代IVIVC/PBPK連携モデルのCMC開発指針を提供。"
+      ]
+    },
+    {
+      "title_ja": "長期間保存および熱ストレス下におけるRSウイルス様粒子（VLP）ワクチンの免疫原性と防御有効性",
+      "original_title": "Immunogenicity and protective efficacy of a respiratory syncytial virus virus-like particle vaccine following long-term storage and thermal stress",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0022354926004752?dgcid=rss_sd_all",
+      "source": "Journal of Pharmaceutical Sciences",
+      "category_tag": "抗体・バイオプロセス",
+      "points": [
+        "RSウイルス（RSV）に対するVLPワクチン製剤の長期低温保存および過酷熱ストレス条件下での物理化学的安定性と免疫原性の相関を評価。",
+        "熱ストレス負荷後も一定期間構造的完全性と抗原性が維持され、マウスモデルにおいて中和抗体誘導能および感染防御効果が保持される限界条件を特定。",
+        "コールドチェーン依存低減を目指すワクチン製剤設計、安定性評価試験、および保存可能期間（シェルフライフ）設定のための有用な安定性プロファイルを提供。"
+      ]
+    },
+    {
+      "title_ja": "チャイニーズハムスター卵巣（CHO）細胞における浸透圧応答性プロモーターのスクリーニングと抗体生産への応用",
+      "original_title": "Screening for osmotic-responsive promoters in Chinese hamster ovary cells and their application to antibody production",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1389172326003373?dgcid=rss_sd_all",
+      "source": "Journal of Bioscience and Bioengineering",
+      "category_tag": "抗体・バイオプロセス",
+      "points": [
+        "抗体医薬品のアップストリーム工程において、培養高浸透圧負荷により誘導発現可能な新規CHO細胞内在性プロモーターを網羅的に同定・評価。",
+        "浸透圧ストレス下で特異的に転写活性が向上するプロモーターを導入した発現系により、定常増殖期から生産期への移行に伴う組換え抗体の比生産速度（qP）を向上。",
+        "二相性流加培養プロセスにおける誘導発現制御や、バイオリアクター培養工程の生産効率・収率最適化に資する宿主・ベクター工学的アプローチを提示。"
+      ]
+    },
+    {
+      "title_ja": "saRNA送達システムによるEml1の持続的活性化を介したラット脊髄損傷後の軸索再生促進",
+      "original_title": "Sustained activation of Eml1 via a saRNA delivery system promotes axonal regeneration after rat spinal cord injury",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0168365926010217?dgcid=rss_sd_all",
+      "source": "Journal of Controlled Release",
+      "category_tag": "製剤・DDS",
+      "points": [
+        "内在性遺伝子（Eml1）の持続的転写活性化を誘導する低分子活性化RNA（saRNA）を内包した非ウイルス性高分子ナノデリバリーシステムを開発・評価。",
+        "ナノ粒子による核酸保護と高効率な細胞内送達により、脊髄局所での標的遺伝子の長期発現誘導を達成し、ラットモデルで運動機能と軸索再生の改善を確認。",
+        "mRNAやsiRNAとは異なる作用機序を持つsaRNA医薬品の製剤化技術、粒子安定性、および局所送達用DDSキャリア設計への実用的示唆。"
+      ]
+    },
+    {
+      "title_ja": "コンドロイチン硫酸機能化脂質ナノ粒子（LNP）によるトリプル併用化学免疫療法の実現：腫瘍免疫原性増強と獲得免疫逃避の抑制",
+      "original_title": "Chondroitin sulfate-functionalized lipid nanoparticles enable clinically inspired triple-drug chemo-immunotherapy by amplifying tumor immunogenicity and suppressing adaptive immune escape",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0378517326011634?dgcid=rss_sd_all",
+      "source": "International Journal of Pharmaceutics",
+      "category_tag": "製剤・DDS",
+      "points": [
+        "CD44受容体標的性を持つコンドロイチン硫酸で表面修飾した脂質ナノ粒子（LNP）を用い、作用機序の異なる多剤を単一粒子に共内包する製剤プラットフォームを構築。",
+        "均一なナノ粒子径と高い封入効率を実現し、免疫原性細胞死（ICD）の誘導と免疫チェックポイント抑制経路の遮断を同一標的部位で高効率に達成。",
+        "複合製剤（Co-formulation）におけるLNP脂質組成の最適化手法や、多成分封入ナノ粒子の品質特性解析・物理化学的安定性制御の知見を提供。"
+      ]
+    },
+    {
+      "title_ja": "産業用製剤開発における機械学習の応用可能性：現状と展望",
+      "original_title": "Industrial formulation development – any potential for application of machine learning?",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0169409X26002516?dgcid=rss_sd_all",
+      "source": "Advanced Drug Delivery Reviews",
+      "category_tag": "製剤・DDS",
+      "points": [
+        "医薬品産業における製剤処方設計、賦形剤適合性予測、製造プロセス最適化に対する機械学習（ML）の適用事例と実用上の課題を総括。",
+        "低分子からバイオ医薬品・ナノ粒子製剤に至るまで、少数の実験データからの転移学習やアクティブラーニングによるスクリーニング加速効果を検証。",
+        "CMC開発におけるQuality by Design（QbD）へのML統合、データ整合性の担保、規制当局対応におけるモデル解釈性（XAI）の重要性を指摘。"
+      ]
+    },
+    {
+      "title_ja": "PEG-b-PDLLAコポリマーライブラリ由来の機械学習封入マップを用いた難水溶性薬物向けミセル処方スクリーニング",
+      "original_title": "Machine learning-derived drug encapsulation maps from a PEG-<em>b</em>-PDLLA copolymer library guide micelle formulation screening for poorly soluble drugs",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0168365926010278?dgcid=rss_sd_all",
+      "source": "Journal of Controlled Release",
+      "category_tag": "製剤・DDS",
+      "points": [
+        "分子量やブロック比率の異なるPEG-b-PDLLAブロック共重合体ライブラリと機械学習を組み合わせ、難溶性薬物の高分子ミセルへの封入能予測マップを構築。",
+        "分子記述子とポリマー物性から薬物ローディング効率と物理的安定性を高精度に予測し、実験的試行錯誤を大幅に低減した至適処方を抽出。",
+        "高分子ナノ粒子製剤の処方設計期間短縮、ポリマー構造最適化、スケールアップ時における相溶性・安定性担保のCMCワークフローを提示。"
+      ]
+    },
+    {
+      "title_ja": "ラパマイシン誘導性FRB-FKBPオリゴマー化を介した低親和性モジュールの親和性増強バインダーへの変換",
+      "original_title": "Converting low-affinity modules into affinity-enhanced binders through rapamycin-induced FRB-FKBP oligomerization",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1389172326003397?dgcid=rss_sd_all",
+      "source": "Journal of Bioscience and Bioengineering",
+      "category_tag": "抗体・バイオプロセス",
+      "points": [
+        "低分子ラパマイシンにより誘導されるFRB-FKBPヘテロ二量体・多量体化機構を利用し、低親和性タンパク質モジュールのアビディティ（多価結合力）を増強する技術を開発。",
+        "単量体では結合親和性が不十分な結合ドメインを多価化することで、標的抗原に対する見かけの結合親和性と結合特異性を劇的に向上させることに成功。",
+        "次世代バイスペシフィック抗体、人工バインダー、およびアフィニティークロマトグラフィー用リガンド分子の改変・設計への応用可能性を示唆。"
+      ]
+    },
+    {
+      "title_ja": "HIV予防と避妊を同時に達成する超持続性注射剤の非臨床安全性および薬物動態評価",
+      "original_title": "Preclinical safety and pharmacokinetics of an ultra-long-acting injectable formulation for dual HIV prevention and contraception",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0168365926009752?dgcid=rss_sd_all",
+      "source": "Journal of Controlled Release",
+      "category_tag": "製剤・DDS",
+      "points": [
+        "抗レトロウイルス薬と避妊ホルモンを長期にわたり持続放出する超持続性注射剤（LAI）インプラント/ナノ懸濁システムの生体適合性とPKプロファイルを非臨床試験で評価。",
+        "単回投与後、数か月にわたって治療有効濃度を維持し、注射局所の組織毒性や全身性有害事象が極めて低いことを確認。",
+        "持続性注射製剤（LAI）における初期バースト抑制技術、生分解性ポリマーの生体内分解挙動、およびCMC品質管理基準の策定に寄与。"
+      ]
+    },
+    {
+      "title_ja": "柔軟性リポソームは力学的適応と細胞外マトリックス再構築を介して卵巣癌腹膜播種における腫瘍浸透性を促進する",
+      "original_title": "Flexible liposomes promote tumor penetration through mechanical adaptation and extracellular matrix remodeling in ovarian cancer peritoneal metastasis",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0168365926010175?dgcid=rss_sd_all",
+      "source": "Journal of Controlled Release",
+      "category_tag": "製剤・DDS",
+      "points": [
+        "脂質膜の弾性と流動性を精密に調整した「柔軟性リポソーム」を開発し、緻密な間質圧と細胞外マトリックス（ECM）を有する腫瘍組織への深部浸透挙動を解析。",
+        "高い変形能を有するリポソーム処方が、従来型リポソーム（剛性粒子）と比較して細胞間隙を通過し腫瘍深部へ均一に到達し、優れた治療効果を実証。",
+        "ナノ製剤の膜物性（膜流動性・弾性率）の測定法および規格設定、腫瘍微小環境を考慮したリポソームCMC設計の重要性を提示。"
+      ]
+    }
+  ]
+}
